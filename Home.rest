@@ -1,0 +1,2 @@
+Welcome to the fraxtionz wiki!
+Because this library is simple, you should read the docs instead of this empty wiki.
